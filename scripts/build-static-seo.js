@@ -128,6 +128,8 @@ ${JSON.stringify(
     rel="stylesheet"
   />
   <link rel="stylesheet" href="../css/style.css" />
+  <meta name="google-adsense-account" content="ca-pub-2832600235216910">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2832600235216910" crossorigin="anonymous"></script>
 </head>
 <body>
   <header class="navbar">
@@ -334,7 +336,13 @@ ${urlNodes}
 
 function buildRobotsTxt(site) {
   const baseUrl = (site.domain || 'https://veredasdasabedoria.com.br').replace(/\/+$/, '');
-  return `User-agent: *
+  return `User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
 Allow: /
 Disallow: /admin.html
 

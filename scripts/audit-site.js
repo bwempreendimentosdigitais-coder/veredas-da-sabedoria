@@ -181,6 +181,25 @@ function runAudit() {
     if (!robotsText.includes('https://veredasdasabedoria.com.br/sitemap.xml')) {
       errors.push('robots.txt não aponta para https://veredasdasabedoria.com.br/sitemap.xml');
     }
+    if (!robotsText.includes('Mediapartners-Google') || !robotsText.includes('Googlebot')) {
+      errors.push('robots.txt não libera explicitamente Mediapartners-Google e Googlebot');
+    }
+  }
+
+  // 5. Auditar ads.txt e tags do Google AdSense nas páginas
+  const adsTxtPath = path.join(ROOT_DIR, 'ads.txt');
+  if (!fileExistsNonEmpty(adsTxtPath)) {
+    errors.push('ads.txt ausente ou vazio.');
+  } else {
+    const adsTxt = fs.readFileSync(adsTxtPath, 'utf8').trim();
+    if (adsTxt !== 'google.com, pub-2832600235216910, DIRECT, f08c47fec0942fa0') {
+      errors.push('ads.txt não contém exatamente a linha oficial do publisher.');
+    }
+  }
+  for (const [relFile, content] of htmlCache.entries()) {
+    if (!content.includes('ca-pub-2832600235216910')) {
+      errors.push(`Tag Google AdSense (ca-pub-2832600235216910) ausente em ${relFile}`);
+    }
   }
 
   console.log('=== AUDITORIA VEREDAS DA SABEDORIA ===');
