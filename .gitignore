@@ -1,0 +1,17 @@
+# Dependências e caches
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema Operacional e Editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local

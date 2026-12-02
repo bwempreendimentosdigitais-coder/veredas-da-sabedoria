@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Editorial — Veredas da Sabedoria</title>
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar Fixa -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">✦ VEREDAS DA SABEDORIA</a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Ver Site</a></li>
+          <li><a href="index.html#artigos">Artigos</a></li>
+          <li><a href="admin.html" class="nav-admin-link">Painel Editorial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="admin-header">
+    <div class="container">
+      <h1>Painel Editorial — Veredas da Sabedoria</h1>
+      <p>
+        Crie novos artigos bíblicos, gere o arquivo <code>site-data.json</code> atualizado e publique com SEO estático otimizado.
+      </p>
+    </div>
+  </section>
+
+  <main class="container admin-layout">
+    <!-- Formulário de Novo Artigo -->
+    <section class="admin-card">
+      <h2>Publicar Novo Artigo</h2>
+      <form id="articleForm">
+        <div class="form-group">
+          <label for="title">Título do Artigo</label>
+          <input
+            type="text"
+            id="title"
+            required
+            placeholder="Ex.: A Mansidão que Conquista Corações"
+          />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="category">Categoria</label>
+            <input
+              type="text"
+              id="category"
+              required
+              placeholder="Ex.: Sabedoria Prática"
+            />
+          </div>
+          <div class="form-group">
+            <label for="reference">Referência Bíblica</label>
+            <input
+              type="text"
+              id="reference"
+              required
+              placeholder="Ex.: Provérbios 16:32"
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="readTime">Tempo de Leitura</label>
+            <input
+              type="text"
+              id="readTime"
+              required
+              placeholder="Ex.: 5 min de leitura"
+            />
+          </div>
+          <div class="form-group">
+            <label for="coverName">Nome da Capa (.jpg minúsculo)</label>
+            <input
+              type="text"
+              id="coverName"
+              required
+              placeholder="Ex.: mansidao-coracao.jpg"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="excerpt">Resumo Motivador</label>
+          <textarea
+            id="excerpt"
+            rows="3"
+            required
+            placeholder="Breve síntese inspiradora que aparecerá no card inicial e nas meta tags..."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="paragraphs">Parágrafos do Artigo (separe cada parágrafo por uma linha em branco)</label>
+          <textarea
+            id="paragraphs"
+            rows="8"
+            required
+            placeholder="Primeiro parágrafo completo...&#10;&#10;Segundo parágrafo completo...&#10;&#10;Terceiro parágrafo completo..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">
+          Gerar JSON Atualizado
+        </button>
+
+        <div id="statusBanner" class="status-banner"></div>
+      </form>
+    </section>
+
+    <!-- Saída JSON, Download e Checklist -->
+    <aside class="admin-card">
+      <h2>JSON Completo &amp; Publicação</h2>
+
+      <div class="form-group">
+        <label for="jsonOutput">Conteúdo de <code>data/site-data.json</code></label>
+        <textarea id="jsonOutput" class="json-output" readonly></textarea>
+      </div>
+
+      <button
+        type="button"
+        id="downloadBtn"
+        class="btn btn-outline-gold"
+        style="width: 100%; color: var(--navy-deep);"
+        disabled
+      >
+        Baixar site-data.json Completo
+      </button>
+
+      <div class="checklist-box">
+        <h3>Checklist de Publicação (Node.js &amp; Git)</h3>
+        <ol>
+          <li>
+            Salve a imagem de capa em <code>assets/img/</code> com o mesmo nome minúsculo informado no formulário.
+          </li>
+          <li>
+            Substitua o arquivo <code>data/site-data.json</code> pelo arquivo baixado acima.
+          </li>
+          <li>
+            Execute o gerador de páginas SEO estáticas e sitemap:<br />
+            <code>npm run build:seo</code> ou <code>node scripts/build-static-seo.js</code>
+          </li>
+          <li>
+            Envie as alterações para o repositório:<br />
+            <code>git add .</code><br />
+            <code>git commit -m "Novo artigo publicado"</code><br />
+            <code>git push</code>
+          </li>
+        </ol>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">✦ VEREDAS DA SABEDORIA</div>
+      <p class="footer-verse">
+        "O temor do Senhor é o princípio da sabedoria, e o conhecimento do Santo a prudência."
+      </p>
+      <p class="footer-verse-ref">Provérbios 9:10</p>
+      <div class="footer-bottom">
+        &copy; 2026 Veredas da Sabedoria (veredasdasabedoria.com.br). Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let currentSiteData = {
+      site: {
+        name: 'Veredas da Sabedoria',
+        domain: 'https://veredasdasabedoria.com.br',
+        tagline:
+          'A vereda dos justos é como a luz da aurora, que vai brilhando mais e mais até ser dia perfeito.'
+      },
+      articles: [],
+      curiosities: [],
+      worldNews: []
+    };
+
+    const jsonOutputEl = document.getElementById('jsonOutput');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const statusBanner = document.getElementById('statusBanner');
+
+    function slugify(text) {
+      return text
+        .toString()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9\s-]/g, '')
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-');
+    }
+
+    function normalizeCoverFilename(name) {
+      let clean = name.trim().toLowerCase().replace(/\s+/g, '-');
+      clean = clean.replace(/^assets\/img\//, '');
+      if (!clean.endsWith('.jpg')) {
+        clean = clean.replace(/\.[^.]+$/, '') + '.jpg';
+      }
+      return `assets/img/${clean}`;
+    }
+
+    async function loadInitialJson() {
+      try {
+        const res = await fetch('data/site-data.json');
+        if (res.ok) {
+          currentSiteData = await res.json();
+        }
+      } catch (e) {
+        console.warn('Carregamento inicial via fetch indisponível; usando estrutura base.');
+      }
+      jsonOutputEl.value = JSON.stringify(currentSiteData, null, 2);
+      downloadBtn.disabled = false;
+    }
+
+    document.getElementById('articleForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const title = document.getElementById('title').value.trim();
+      const category = document.getElementById('category').value.trim();
+      const reference = document.getElementById('reference').value.trim();
+      const readTime = document.getElementById('readTime').value.trim();
+      const coverRaw = document.getElementById('coverName').value.trim();
+      const excerpt = document.getElementById('excerpt').value.trim();
+      const paragraphsRaw = document.getElementById('paragraphs').value;
+
+      const contentArray = paragraphsRaw
+        .split(/\n\s*\n/)
+        .map((p) => p.trim())
+        .filter((p) => p.length > 0);
+
+      const newArticle = {
+        id: slugify(title),
+        title,
+        category,
+        reference,
+        date: new Date().toISOString().split('T')[0],
+        readTime,
+        cover: normalizeCoverFilename(coverRaw),
+        excerpt,
+        content: contentArray.length > 0 ? contentArray : [excerpt]
+      };
+
+      if (!Array.isArray(currentSiteData.articles)) {
+        currentSiteData.articles = [];
+      }
+
+      // Remove artigo anterior com mesmo id se existir e insere no topo
+      currentSiteData.articles = currentSiteData.articles.filter(
+        (item) => item.id !== newArticle.id
+      );
+      currentSiteData.articles.unshift(newArticle);
+
+      jsonOutputEl.value = JSON.stringify(currentSiteData, null, 2);
+      downloadBtn.disabled = false;
+
+      statusBanner.style.display = 'block';
+      statusBanner.textContent = `Artigo "${newArticle.title}" (id: ${newArticle.id}) inserido no topo da lista! Agora clique em "Baixar site-data.json Completo".`;
+    });
+
+    downloadBtn.addEventListener('click', function () {
+      const blob = new Blob([jsonOutputEl.value], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'site-data.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
+    loadInitialJson();
+  </script>
+</body>
+</html>

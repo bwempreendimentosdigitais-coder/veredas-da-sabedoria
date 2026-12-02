@@ -1,0 +1,21 @@
+{
+  "name": "veredas-da-sabedoria",
+  "version": "1.0.0",
+  "description": "Portal cristão de sabedoria bíblica, reflexões de Provérbios, curiosidades históricas e novidades cristãs globais.",
+  "main": "scripts/build-static-seo.js",
+  "scripts": {
+    "build:seo": "node scripts/build-static-seo.js",
+    "audit": "node scripts/audit-site.js",
+    "publish:prep": "node scripts/build-static-seo.js && node scripts/audit-site.js"
+  },
+  "keywords": [
+    "sabedoria",
+    "proverbios",
+    "salomao",
+    "biblia",
+    "devocional",
+    "veredas-da-sabedoria"
+  ],
+  "author": "Veredas da Sabedoria",
+  "license": "ISC"
+}
