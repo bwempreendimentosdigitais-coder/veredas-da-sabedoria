@@ -51,7 +51,7 @@ function buildArticleHtml(article, site) {
 ${article.sources
   .map(
     (s) =>
-      `            <li><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.label)}</a></li>`
+      `            <li><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.label || s.title)}</a></li>`
   )
   .join('\n')}
           </ul>

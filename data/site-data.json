@@ -6,6 +6,44 @@
   },
   "articles": [
     {
+      "id": "ansiedade-boa-palavra-proverbios",
+      "section": "main",
+      "title": "A Ansiedade Abate o Coração, Mas a Boa Palavra o Alegra",
+      "category": "Mentalidade, Foco & Saúde Emocional",
+      "reference": "Provérbios 12:25",
+      "date": "2026-12-03",
+      "readTime": "6 min de leitura",
+      "cover": "assets/img/ansiedade-boa-palavra.jpg",
+      "fallbackCover": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80",
+      "excerpt": "Muito antes da neurociência moderna descrever o impacto do estresse crônico sobre o organismo, o Rei Salomão diagnosticou com precisão cirúrgica o peso da ansiedade sobre a mente humana — e revelou o antídoto verbal capaz de restaurar o ânimo.",
+      "content": [
+        "Em Provérbios 12:25, o Rei Salomão registra uma das observações psicológicas e espirituais mais precisas de toda a literatura antiga: 'A ansiedade no coração do homem o abate, mas a boa palavra o alegra.' Em apenas duas linhas construídas pelo tradicional paralelismo hebraico, o texto revela tanto o mecanismo silencioso do desgaste emocional quanto a ferramenta prática que devolve estabilidade e vigor à alma.",
+        "<h3>O Significado Original no Hebraico: De'agah e Leb</h3>",
+        "No texto original hebraico, a palavra traduzida como 'ansiedade' ou 'solicitude' é <strong>de'agah</strong> (Strong H1674), um termo que descreve uma preocupação profunda, um temor antecipatório que comprime e sobrecarrega o interior. Já o verbo 'abate' vem de <strong>shachach</strong> (Strong H7817), que significa literalmente curvar-se, afundar ou perder a postura ereta sob um fardo pesado demais para carregar sozinho.",
+        "Quando Salomão afirma que essa preocupação pesa sobre o <strong>leb</strong> (coração), na antropologia bíblica ele não se refere apenas às emoções passageiras, mas ao centro de comando da mente, da vontade, do raciocínio e das decisões. A ansiedade crônica rouba a clareza mental, paralisa a iniciativa e drena a energia vital antes mesmo que o problema temido aconteça.",
+        "<h3>A Conexão Direta com os Ensinamentos de Jesus Cristo</h3>",
+        "Séculos depois, Jesus Cristo retomou exatamente esse diagnóstico de Provérbios no Sermão do Monte (Mateus 6:25-34). Ao perguntar 'Qual de vós poderá, com todas as suas preocupações, acrescentar um único côvado ao curso da sua vida?', Cristo demonstrou que a ansiedade é um esforço estéril que consome o presente sem resolver o amanhã, convidando o ser humano a substituir a inquietação pela confiança ativa e pelo foco nas prioridades eternas do dia de hoje.",
+        "<h3>O Poder Restaurador da 'Boa Palavra' (Dabar Tob)</h3>",
+        "Na segunda metade do provérbio, Salomão apresenta o antídoto: <strong>dabar tob</strong> — uma palavra boa, oportuna, verdadeira e edificante — que 'alegra' (<em>samach</em>, Strong H8055), devolvendo brilho, esperança e leveza ao coração abatido. Isso opera em duas frentes complementares na vida prática: a palavra que alimentamos internamente e a palavra que oferecemos aos outros.",
+        "<h3>Três Passos Práticos Para Blindar Sua Mente Hoje</h3>",
+        "Primeiro, <strong>substitua a ruminação mental pela leitura em voz alta das Escrituras</strong>: ao declarar verdades bíblicas sólidas nos momentos de pressão, você interrompe o ciclo de pensamentos catastróficos e ancora a mente em promessas imutáveis. Segundo, <strong>filtre os ruídos informativos antes de dormir e ao acordar</strong>, evitando começar o dia absorvendo notícias alarmistas antes de fortalecer o espírito. Terceiro, <strong>torne-se um instrumento de 'boa palavra' na sua casa e no seu trabalho</strong>: uma frase de encorajamento sincero, reconhecimento ou orientação serena pode literalmente erguer alguém que estava prestes a desistir."
+      ],
+      "sources": [
+        {
+          "title": "BibleHub — Estudo Léxico Hebraico de Provérbios 12:25 (De'agah H1674 / Shachach H7817)",
+          "url": "https://biblehub.com/interlinear/proverbs/12-25.htm"
+        },
+        {
+          "title": "Sociedade Bíblica do Brasil (SBB) — Texto Bíblico e Paralelismo Sapiencial em Provérbios",
+          "url": "https://www.sbb.org.br/"
+        },
+        {
+          "title": "Blue Letter Bible — Léxico Gesenius: O Conceito de Leb (Coração e Mente) no Antigo Testamento",
+          "url": "https://www.blueletterbible.org/lexicon/h3820/kjv/wlc/0-1/"
+        }
+      ]
+    },
+    {
       "id": "principio-da-sabedoria-decisoes",
       "section": "main",
       "title": "O Princípio da Sabedoria nas Decisões Diárias",
