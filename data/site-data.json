@@ -6,6 +6,44 @@
   },
   "articles": [
     {
+      "id": "planejamento-estrategico-proverbios",
+      "section": "main",
+      "title": "Planejamento Estratégico à Luz de Provérbios 21:5: Por Que a Pressa Empobrece",
+      "category": "Propósito, Trabalho & Prosperidade Íntegra",
+      "reference": "Provérbios 21:5",
+      "date": "2026-12-05",
+      "readTime": "7 min de leitura",
+      "cover": "assets/img/planejamento-proverbios.jpg",
+      "fallbackCover": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "excerpt": "Em um mundo obcecado por atalhos e resultados imediatos, o Rei Salomão estabeleceu uma lei de gestão atemporal: planos cuidadosos conduzem à abundância, enquanto a precipitação cobra um preço alto.",
+      "content": [
+        "No capítulo 21, versículo 5 do livro de Provérbios, o Rei Salomão apresenta um princípio direto de administração, finanças e propósito de vida. A sabedoria bíblica contrasta dois caminhos opostos na construção de qualquer projeto: de um lado, os planos bem estruturados de quem trabalha com diligência levam à fartura; de outro, todo aquele que age de maneira precipitada acaba caminhando para a escassez.",
+        "<h3>O Significado Original no Hebraico: Machashabah e Ots</h3>",
+        "Na língua original em que Provérbios foi escrito, a expressão traduzida como 'planos' ou 'pensamentos' é <strong>machashabah</strong> (Strong H4284), palavra que designa um projeto desenhado com cálculo, intenção e arquitetura mental antes da execução. Quando associada ao termo <strong>charuts</strong> (diligente, decidido, afiado, Strong H2742), a imagem formada é a de alguém que não apenas sonha, mas desenha etapas claras e trabalha com constância.",
+        "Em contrapartida, o vocábulo hebraico para 'apressado' vem da raiz <strong>uts</strong> (Strong H213), que transmite a ideia de pressionar, atropelar etapas ou agir sob impulso emocional sem avaliar custos e consequências. O texto bíblico alerta que essa pressa desordenada produz <strong>machsor</strong> (falta, déficit ou empobrecimento, Strong H4270) — tanto no patrimônio financeiro quanto na paz familiar e na energia emocional.",
+        "<h3>A Conexão com os Ensinamentos de Jesus Cristo</h3>",
+        "Séculos mais tarde, Jesus Cristo ilustrou exatamente esse fundamento de Provérbios ao ensinar sobre o cálculo prévio antes de iniciar uma grande obra (Lucas 14:28-30). Ao perguntar quem desejaria construir uma torre sem primeiro sentar-se e calcular as despesas para saber se possui recursos suficientes para concluí-la, Cristo validou o planejamento estratégico como uma virtude espiritual e um dever de mordomia responsável.",
+        "<h3>Por Que a Impulsividade Drena Recursos e Saúde</h3>",
+        "Na vida moderna, a pressa costuma se disfarçar de urgência produtiva: compras por impulso, contratos assinados sem leitura atenta, investimentos baseados em euforia passageira ou decisões profissionais tomadas no calor da ansiedade. Quando pulamos a etapa da reflexão, trocamos a construção sólida pelo desgaste de ter que refazer o que foi mal alicerçado.",
+        "<h3>Quatro Passos Práticos Para Aplicar Provérbios 21:5 Hoje</h3>",
+        "Primeiro, <strong>institua a regra das 48 horas para decisões financeiras e profissionais relevantes</strong>: nunca feche um compromisso importante sob pressão emocional imediata; reserve um intervalo para revisar números e ouvir conselhos prudentes. Segundo, <strong>coloque suas metas no papel com etapas semanais claras</strong>, transformando desejos abstratos em ações mensuráveis. Terceiro, <strong>elimine os pequenos vazamentos de tempo e orçamento</strong>, acompanhando semanalmente para onde vão suas horas e seus recursos. Quarto, <strong>celebre a constância diária em vez de buscar atalhos</strong>, lembrando que a prosperidade íntegra é fruto de disciplina fiel ao longo das estações."
+      ],
+      "sources": [
+        {
+          "title": "BibleHub — Estudo Léxico Hebraico de Provérbios 21:5 (Machashabah H4284 / Uts H213)",
+          "url": "https://biblehub.com/interlinear/proverbs/21-5.htm"
+        },
+        {
+          "title": "Sociedade Bíblica do Brasil (SBB) — Sabedoria Sapiencial e Mordomia em Provérbios",
+          "url": "https://www.sbb.org.br/"
+        },
+        {
+          "title": "Blue Letter Bible — Léxico Gesenius: O Conceito de Diligência (Charuts H2742)",
+          "url": "https://www.blueletterbible.org/lexicon/h2742/kjv/wlc/0-1/"
+        }
+      ]
+    },
+    {
       "id": "ansiedade-boa-palavra-proverbios",
       "section": "main",
       "title": "A Ansiedade Abate o Coração, Mas a Boa Palavra o Alegra",
