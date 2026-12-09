@@ -223,10 +223,8 @@
         bodyEl.innerHTML = '';
         (article.content || []).forEach((block) => {
           const trimmed = String(block || '').trim();
-          if (trimmed.startsWith('<h3>') && trimmed.endsWith('</h3>')) {
-            const h3 = document.createElement('h3');
-            h3.innerHTML = trimmed.slice(4, -5);
-            bodyEl.appendChild(h3);
+          if (/^<(div|p|h2|h3|h4|table|ol|ul|blockquote|aside)\b/i.test(trimmed)) {
+            bodyEl.insertAdjacentHTML('beforeend', trimmed);
           } else {
             const p = document.createElement('p');
             p.innerHTML = trimmed;

@@ -36,7 +36,7 @@ function buildArticleHtml(article, site) {
   const paragraphsHtml = (article.content || [])
     .map((block) => {
       const trimmed = String(block || '').trim();
-      if (trimmed.startsWith('<h3>') && trimmed.endsWith('</h3>')) {
+      if (/^<(div|p|h2|h3|h4|table|ol|ul|blockquote|aside)\b/i.test(trimmed)) {
         return `        ${trimmed}`;
       }
       return `        <p>${trimmed}</p>`;
