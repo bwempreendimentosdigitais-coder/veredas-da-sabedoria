@@ -1192,6 +1192,30 @@ a {
   border-bottom: none;
 }
 
+.lexicon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.lexicon-grid p {
+  background: rgba(20, 184, 166, 0.08);
+  border: 1px solid rgba(45, 212, 191, 0.32);
+  border-top: 3px solid var(--gold-wisdom);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  margin-bottom: 0 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.72 !important;
+}
+
+@media (max-width: 720px) {
+  .lexicon-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .article-sources {
   margin-top: 2.5rem;
   padding-top: 1.5rem;
