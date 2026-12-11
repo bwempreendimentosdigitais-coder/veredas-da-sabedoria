@@ -143,8 +143,8 @@ function runAudit() {
     }
 
     // Verificar rodapé (E-mail e WhatsApp)
-    if (!content.includes('mailto:afiliadobworld@gmail.com')) {
-      errors.push(`Link mailto:afiliadobworld@gmail.com ausente no rodapé de ${relFile}`);
+    if (!content.includes('mailto:menteconectada2024@gmail.com')) {
+      errors.push(`Link mailto:menteconectada2024@gmail.com ausente no rodapé de ${relFile}`);
     }
     if (!content.includes('https://wa.me/5513991210619')) {
       errors.push(`Link WhatsApp wa.me/5513991210619 ausente no rodapé de ${relFile}`);
@@ -157,8 +157,8 @@ function runAudit() {
   if (!indexHtml.includes('id="eletterForm"')) {
     errors.push('Formulário #eletterForm não encontrado em index.html');
   }
-  if (!appJs.includes('https://formsubmit.co/ajax/afiliadobworld@gmail.com')) {
-    errors.push('Integração FormSubmit (afiliadobworld@gmail.com) não encontrada em js/app.js');
+  if (!appJs.includes('https://formsubmit.co/ajax/menteconectada2024@gmail.com')) {
+    errors.push('Integração FormSubmit (menteconectada2024@gmail.com) não encontrada em js/app.js');
   }
 
   // 4. Auditar sitemap.xml e robots.txt

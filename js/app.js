@@ -322,7 +322,7 @@ function initELetterForm() {
 
     // Envio assíncrono via FormSubmit
     try {
-      await fetch('https://formsubmit.co/ajax/afiliadobworld@gmail.com', {
+      await fetch('https://formsubmit.co/ajax/menteconectada2024@gmail.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
