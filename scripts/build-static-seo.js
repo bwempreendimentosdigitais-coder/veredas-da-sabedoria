@@ -144,6 +144,7 @@ ${JSON.stringify(
           <li><a href="../index.html#novidades">Novidades</a></li>
           <li><a href="../sobre.html">Sobre Nós</a></li>
           <li><a href="../privacidade.html">Política de Privacidade</a></li>
+          <li><a href="../contato.html">Contato</a></li>
         </ul>
       </nav>
     </div>
@@ -208,6 +209,7 @@ ${sourcesHtml}
             <li><a href="../index.html#e-letter">Assinar E-Letter</a></li>
             <li><a href="../sobre.html">Sobre Nós</a></li>
             <li><a href="../privacidade.html">Política de Privacidade</a></li>
+            <li><a href="../contato.html">Contato</a></li>
           </ul>
         </div>
 
@@ -307,6 +309,12 @@ function buildSitemapXml(articles, site) {
       lastmod: today,
       changefreq: 'monthly',
       priority: '0.5'
+    },
+    {
+      loc: `${baseUrl}/contato.html`,
+      lastmod: today,
+      changefreq: 'monthly',
+      priority: '0.6'
     },
     ...articles.map((article) => ({
       loc: `${baseUrl}/artigos/${article.id}.html`,
@@ -440,7 +448,7 @@ function main() {
 
   const sitemapXml = buildSitemapXml(articles, site);
   fs.writeFileSync(SITEMAP_PATH, sitemapXml, 'utf8');
-  console.log(`Gerado: sitemap.xml (${articles.length + 4} URLs)`);
+  console.log(`Gerado: sitemap.xml (${articles.length + 5} URLs)`);
 
   const robotsTxt = buildRobotsTxt(site);
   fs.writeFileSync(ROBOTS_PATH, robotsTxt, 'utf8');

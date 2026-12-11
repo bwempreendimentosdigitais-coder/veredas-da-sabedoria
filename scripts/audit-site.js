@@ -12,7 +12,7 @@ function fileExistsNonEmpty(absPath) {
 }
 
 function collectHtmlFiles() {
-  const rootPages = ['index.html', 'artigo.html', 'sobre.html', 'privacidade.html', 'lgpd.html'];
+  const rootPages = ['index.html', 'artigo.html', 'sobre.html', 'privacidade.html', 'lgpd.html', 'contato.html'];
   const artigosDir = path.join(ROOT_DIR, 'artigos');
   const artigoPages = fs.existsSync(artigosDir)
     ? fs

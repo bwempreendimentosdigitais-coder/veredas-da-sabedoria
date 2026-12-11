@@ -88,7 +88,7 @@ a {
   justify-content: center;
   min-height: 88px;
   padding: 0.45rem 0;
-  gap: 3.25rem;
+  gap: 2.5rem;
 }
 
 .brand-logo {
@@ -125,7 +125,7 @@ a {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.65rem;
+  gap: 1.35rem;
   list-style: none;
 }
 
