@@ -1210,14 +1210,16 @@ a {
   line-height: 1.72 !important;
 }
 
-.gates-protocol {
+.gates-protocol,
+.vocation-contrast {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
   margin: 1.5rem 0 2rem;
 }
 
-.gates-protocol p {
+.gates-protocol p,
+.vocation-contrast p {
   background: rgba(20, 184, 166, 0.08);
   border: 1px solid rgba(45, 212, 191, 0.32);
   border-left: 4px solid var(--aqua-primary);
@@ -1228,9 +1230,14 @@ a {
   line-height: 1.72 !important;
 }
 
+.vocation-contrast p {
+  border-left-color: var(--gold-wisdom);
+}
+
 @media (max-width: 720px) {
   .lexicon-grid,
-  .gates-protocol {
+  .gates-protocol,
+  .vocation-contrast {
     grid-template-columns: 1fr;
   }
 }
