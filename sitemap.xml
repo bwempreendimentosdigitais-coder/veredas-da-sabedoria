@@ -2,33 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://veredasdasabedoria.com.br/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/sobre.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/privacidade.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/lgpd.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/contato.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://veredasdasabedoria.com.br/artigos/quando-jesus-citou-sabedoria-salomao.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/artigos/integridade-negocios-proverbios.html</loc>
@@ -62,19 +68,19 @@
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/artigos/principio-da-sabedoria-decisoes.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/artigos/guarda-o-teu-coracao.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/artigos/diligencia-e-prosperidade.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,7 +110,7 @@
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/artigos/digitalizacoes-manuscritos-biblicos-jerusalem.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,7 +122,7 @@
   </url>
   <url>
     <loc>https://veredasdasabedoria.com.br/artigos/projetos-traducao-biblia-novos-idiomas.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
